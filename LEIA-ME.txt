@@ -1,0 +1,1 @@
+Envie TODO o conteúdo desta pasta para a raiz do repositório GitHub. Inclua a pasta app e a pasta .github. Depois abra Actions > Build APK > Run workflow. Ao concluir, baixe o artefato tripulacao-suspeita-apk.
